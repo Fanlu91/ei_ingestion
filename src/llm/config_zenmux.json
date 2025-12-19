@@ -1,0 +1,8 @@
+{
+  "vendor": "openai",
+  "models": {
+    "guestExtraction": "google/gemini-3-pro-preview-free",
+    "transcriptAnalysis": "google/gemini-3-pro-preview-free"
+  }
+}
+

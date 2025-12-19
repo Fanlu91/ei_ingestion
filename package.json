@@ -1,0 +1,32 @@
+{
+  "name": "episodeindex-workflow",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "workflow:stage0": "tsx scripts/workflow/run-stage.ts channel-setup",
+    "workflow:stage1": "tsx scripts/workflow/run-stage.ts episode-list",
+    "workflow:stage2": "tsx scripts/workflow/run-stage.ts episode-bootstrap",
+    "workflow:stage3": "tsx scripts/workflow/run-stage.ts guest-enrichment",
+    "workflow:stage4": "tsx scripts/workflow/run-stage.ts episode-enrichment",
+    "workflow:stage5": "tsx scripts/workflow/run-stage.ts presentation-prep",
+    "workflow:report": "tsx scripts/workflow/report.ts",
+    "workflow:sync": "tsx scripts/workflow/sync-status.ts",
+    "workflow:validate-json": "tsx scripts/workflow/validate-json.ts"
+  },
+  "dependencies": {
+    "@google/genai": "^1.30.0",
+    "dotenv": "^16.5.0",
+    "drizzle-orm": "^0.44.2",
+    "fast-xml-parser": "^4.5.0",
+    "openai": "^4.78.1",
+    "postgres": "^3.4.7",
+    "undici": "^7.16.0",
+    "yaml": "^2.8.1"
+  },
+  "devDependencies": {
+    "@types/node": "^20.17.10",
+    "tsx": "^4.20.3",
+    "typescript": "^5.7.2"
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "vendor": "openai",
+  "models": {
+    "guestExtraction": "gpt-5-nano",
+    "transcriptAnalysis": "gpt-5-nano"
+  }
+}
+

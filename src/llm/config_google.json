@@ -1,0 +1,8 @@
+{
+  "vendor": "google-genai",
+  "models": {
+    "guestExtraction": "gemini-3-pro-preview",
+    "transcriptAnalysis": "gemini-3-pro-preview"
+  }
+}
+

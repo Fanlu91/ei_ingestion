@@ -1,0 +1,20 @@
+{
+  "version": "7",
+  "dialect": "postgresql",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "7",
+      "when": 1764062854835,
+      "tag": "0000_short_edwin_jarvis",
+      "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "7",
+      "when": 1765100000000,
+      "tag": "0001_move_tracker_to_db",
+      "breakpoints": true
+    }
+  ]
+}
